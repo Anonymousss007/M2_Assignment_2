@@ -21,6 +21,7 @@ body {
 }
 
 h1 {
+    text-align: center;
     margin-bottom: 16px;
     font-size: 1.5rem;
 }
@@ -66,7 +67,7 @@ button[type="submit"]:hover {
 .error {
     color: #dc2626;
     font-size: 0.9rem;
-    min-height: 20px;
+    height: 20px;
     margin-top: 8px;
 }
 
