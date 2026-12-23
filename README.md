@@ -88,7 +88,7 @@ node library.js
 git init
 git add .
 git commit -m "Add Day 2 JavaScript and TypeScript assignments"
-git remote add origin <your-repository-url>
+git remote add origin https://github.com/Anonymousss007/M2_Assignment_2
 git push -u origin main
 ```
 
