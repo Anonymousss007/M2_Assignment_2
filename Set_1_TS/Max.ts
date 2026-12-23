@@ -3,10 +3,11 @@ function maxn(arr: number[]): number | undefined {
         return undefined;
     }
 
-    let m = arr[0];
+    let m = arr[0]!;
     for (let i = 0; i < arr.length; i++) {
-        if (arr[i] > m) {
-            m = arr[i];
+        const value = arr[i];
+        if (value !== undefined && value > m) {
+            m = value;
         }
     }
 
